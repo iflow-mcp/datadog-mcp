@@ -1,5 +1,5 @@
 {
-  "name": "datadog-mcp",
+  "name": "@iflow-mcp/datadog-mcp",
   "version": "1.0.0",
   "description": "",
   "type": "module",
